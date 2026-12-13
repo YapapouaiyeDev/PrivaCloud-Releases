@@ -10,7 +10,7 @@ Aucun compte GitHub nécessaire pour télécharger le logiciel ou partager des f
 | --- | --- |
 | Windows x64 | [Installateur MSI](https://github.com/YapapouaiyeDev/PrivaCloud-Releases/releases/download/v1.1.2/PrivaCloud-1.1.2-x64.msi) |
 | Windows x64 portable | [Archive ZIP](https://github.com/YapapouaiyeDev/PrivaCloud-Releases/releases/download/v1.1.2/PrivaCloud-Windows.zip) |
-| Debian et Ubuntu amd64 | [Paquet DEB](https://github.com/YapapouaiyeDev/PrivaCloud-Releases/releases/download/v1.1.2/priva-cloud_1.1.2_amd64.deb) |
+| Debian et Ubuntu amd64 | [Paquet DEB](https://github.com/YapapouaiyeDev/PrivaCloud-Releases/releases/download/v1.1.2/priva-cloud_1.1.2-2_amd64.deb) |
 | Linux x86-64 portable | [Archive TAR.GZ](https://github.com/YapapouaiyeDev/PrivaCloud-Releases/releases/download/v1.1.2/PrivaCloud-linux-x64.tar.gz) |
 
 ## Mise à jour
